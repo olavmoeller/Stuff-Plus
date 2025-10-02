@@ -4,6 +4,7 @@
 !/data prep/
 !/stuff model/
 !.gitignore
+!README.md
 
 # Within data prep folder, exclude specific files and subfolders
 data prep/training data/
