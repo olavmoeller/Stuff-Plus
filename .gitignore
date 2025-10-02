@@ -1,0 +1,35 @@
+# Include only data prep and stuff model folders
+# Exclude everything else at root level
+/*
+!/data prep/
+!/stuff model/
+!.gitignore
+
+# Within data prep folder, exclude specific files and subfolders
+data prep/training data/
+data prep/xwoba_model_calibrated.pkl
+data prep/xrv lookup tables/
+
+# Within stuff model folder, exclude specific subfolders
+stuff model/old stuff/
+stuff model/tjstats stuff/
+
+# Exclude stuff models folder
+stuff model/final things/stuff models/
+
+# Exclude evaluation R2 PNG file and woba era conversion folders
+stuff model/final things/evaluation/stuff_evaluation_r2.png
+stuff model/final things/evaluation/woba era conversion/mlb 2025/
+stuff model/final things/evaluation/woba era conversion/ncaa 2025/
+
+# Exclude output folder in leaderboards
+stuff model/final things/leaderboards/output/
+
+# Common files to ignore
+*.pyc
+__pycache__/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
